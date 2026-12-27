@@ -514,14 +514,6 @@ export default function App() {
           >
             ご要望・ご指摘
           </a>
-          <a 
-            href="https://docs.google.com/forms/d/e/1FAIpQLSdO1AiMbM9WrSfbdFuMWeHNn-wVuWuA3w6KSP3QJ7qCGYZg6g/viewform?usp=header" 
-            target="_blank" 
-            rel="noopener noreferrer"
-            className="footer-link-btn"
-          >
-            イベント情報の提供
-          </a>
         </div>
       </main>
       <div className="build-date" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '12px' }}>
